@@ -1,0 +1,6 @@
+{
+  "name": "CorpusLab — Collecte & Données",
+  "description": "Atelier dédié au rôle Collecte et données du Sujet 2 : collecte OpenAlex/arXiv/Semantic Scholar, déduplication, annotations, accord de Cohen's Kappa, découpage 60/20/20 sans fuite et export des scripts Python.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
